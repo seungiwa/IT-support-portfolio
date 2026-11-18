@@ -1,0 +1,23 @@
+# Virtual machine disks and installers (too large and not proof)
+*.iso
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.ova
+*.ovf
+*.vbox
+*.vbox-prev
+*.nvram
+
+# Secrets
+*.key
+*.pem
+*.pfx
+secrets.*
+.env
+
+# Operating system files
+Thumbs.db
+.DS_Store
+desktop.ini
