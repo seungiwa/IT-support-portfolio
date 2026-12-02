@@ -34,7 +34,7 @@ ping [IP address]
 
 **Proof**
 
-![ipconfig /all on DC showing static IP 192.168.1.10 and gateway 192.168.1.1 (pfSense)](screenshots/day1_01_dc_ipconfig.png)
+[ipconfig /all on DC showing static IP 192.168.1.10 and gateway 192.168.1.1 (pfSense)](screenshots/day1_01_dc_ipconfig.png)
 
 ![ipconfig /all on CLIENT showing 192.168.1.22 on the same subnet](screenshots/day1_02_client_ipconfig.png)
 
@@ -106,10 +106,6 @@ TODO: one short paragraph on why you made the Sales, IT and HR OUs.
 
 
 ## Summary
-
-- **What went well:** TODO
-- **What I would do differently:** TODO
-- **Skills practised:** TODO
 
 - **What went well:** Built a three-VM lab in VirtualBox (DC, CLIENT, pfsense) and confirmed they could reach each other through the pfSense gateway. Promoted DC to a domain controller for corp.local without errors.
 - **What I would do differently:** ``` ```
