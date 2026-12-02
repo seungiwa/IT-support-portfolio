@@ -33,19 +33,22 @@ ping [IP address]
 ```
 
 **Proof**
-***ipconfig /all on DC showing static IP 192.168.1.10***
 
+**ipconfig /all on DC showing static IP 192.168.1.10**
 ![ipconfig /all on DC showing static IP 192.168.1.10 and gateway 192.168.1.1 (pfSense)](screenshots/day1_01_dc_ipconfig.png)
 
+
+**ipconfig /all on CLIENT showing 192.168.1.22**
 ![ipconfig /all on CLIENT showing 192.168.1.22 on the same subnet](screenshots/day1_02_client_ipconfig.png)
 
+
+**pfSense dashboard showing WAN and LAN interfaces**
 ![pfSense dashboard showing WAN and LAN interfaces up](screenshots/day1-03-pfsense-dashboard.png)
 
+**Successful ping from DC to the pfSense gateway**
 ![Successful ping from DC to the pfSense gateway](screenshots/day1_04_ping_test.png)
 
 ## Assignment 2: Create the domain
-
-<!-- Capture: Server Manager showing the AD DS role and the domain name. Delete this comment when done. -->
 
 **What I did**
 
@@ -63,12 +66,13 @@ ping [IP address]
 ```
 
 **Proof**
-![Server Manager on DC01 showing AD DS and DNS roles running](screenshots/day1_05_servermanager.png)
+
+**Server Manager on DC showing AD DS and DNS roles**
+![Server Manager on DC showing AD DS and DNS roles running](screenshots/day1_05_servermanager.png)
 
 
 ## Assignment 3: Model a company
 
-<!-- Capture: OU tree in Active Directory Users and Computers; your script. Delete this comment when done. -->
 
 **What I did**
 
@@ -83,7 +87,9 @@ ping [IP address]
 
 **Proof**
 
+**Active Directory Users and Computers showing the corp.local domain**
 ![Active Directory Users and Computers showing the corp.local domain, OUs and its associated users](screenshots/day1_06_domaintree_users.png)
+
 
 ## Lab details
 
@@ -91,7 +97,7 @@ ping [IP address]
 | --- | --- | --- | --- | --- |
 | DC | Domain controller | Windows Server 2022 | 192.168.1.10 | 3GB |
 | CLIENT | Domain client | Windows 11 | 192.168.1.22 (DHCP) | 2GB |
-| Router | Router | pfSense community | LAN 192.168.1.1/24, WAN (DHCP) | 2GB |
+| Router | Router | pfSense community | LAN: 192.168.1.1/24, WAN: (DHCP) | 2GB |
 
 
 
