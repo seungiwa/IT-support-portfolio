@@ -10,10 +10,10 @@
 | Area | Tools |
 | --- | --- |
 | Virtualization | VirtualBox |
-| Operating systems | Windows 11, Windows Server TODO, Ubuntu Linux |
+| Operating systems | Windows 11, Windows Server 2022, Ubuntu Linux |
 | Identity and policy | Active Directory, Group Policy, PowerShell |
 | Cloud and collaboration | Microsoft 365 admin center, Teams, Outlook |
-| Ticketing | ServiceNow, Spiceworks (TODO if used) |
+| Ticketing | ServiceNow |
 | Remote support | Remote Desktop Connection, TeamViewer, AnyDesk |
 | Deployment | PDQ Deploy |
 | Networking | Cisco Packet Tracer, Wireshark, TCP/IP, DHCP, DNS |
@@ -23,7 +23,7 @@
 
 | Day | Focus | Outcome |
 | --- | --- | --- |
-| 1 | [Lab build, domain, OUs and users](day1-lab-build-domain-users/notes.md) | TODO one line on the outcome |
+| 1 | [Lab build, domain, OUs and users](day1-lab-build-domain-users/notes.md) | Created VMs; installed Active Directory Domain Services; created OUs |
 | 2 | [Group Policy, helpdesk drills, PC rebuild](day2-group-policy-helpdesk/notes.md) | TODO one line on the outcome |
 | 3 | [Microsoft 365 tenant, users, MFA, email drills](day3-microsoft-365-admin/notes.md) | TODO one line on the outcome |
 | 4 | [Onboarding, Teams, ServiceNow ticket queue](day4-onboarding-teams-servicenow/notes.md) | TODO one line on the outcome |
@@ -37,7 +37,7 @@ Only list numbers you can prove. Link each one to its evidence.
 
 | Measure | Result | Evidence |
 | --- | --- | --- |
-| Users created in Active Directory | TODO | [Day 1](day1-lab-build-domain-users/notes.md) |
+| Users created in Active Directory | 10 | [Day 1](day1-lab-build-domain-users/notes.md) |
 | Group Policies configured and tested | TODO | [Day 2](day2-group-policy-helpdesk/notes.md) |
 | Active Directory helpdesk faults fixed | TODO | [Day 2](day2-group-policy-helpdesk/notes.md) |
 | Microsoft 365 users licensed and secured with MFA | TODO | [Day 3](day3-microsoft-365-admin/notes.md) |
