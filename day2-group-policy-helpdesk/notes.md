@@ -30,6 +30,8 @@
 **Key commands or settings**
 
 ```
+gpupdate /force
+gpresult /r
 
 ```
 
@@ -60,77 +62,69 @@
 
 ## Assignment 2: Helpdesk drills
 
-<!-- Capture: Each fault before and after the fix. Delete this comment when done. -->
-
 **What I did**
 
-- TODO step 1
-- TODO step 2
+- Created three common helpdesk faults on the corp.local domain, one at a time, and fixed each from DC and CLIENT.
+- Fault 1: Unlocked a user whose account was locked out after repeated wrong passwords.
+- Fault 2: Reset a forgotten password and forced a change at next sign-in.
+- Fault 3: Moved a user from the wrong OU back to Sales so the drive-mapping policy
+ 
+- Took a screenshot before and after each fix and recorded the problem, cause, fix, verification and time for each one below.
 
 **Key commands or settings**
 
 ```
-TODO paste commands here (remove passwords and keys)
+gpupdate /force
+gpresult /r
 ```
 
-**Proof**
-
-![TODO: what this screenshot proves](screenshots/day2-02-TODO-description.png)
 
 ### Fault 1: Locked-out user
-- **Problem:** User reportedly locked out 
-- **Cause:** TODO what was actually wrong
-- **Fix:** TODO what you did
-- **Verified:** TODO how you proved it was fixed
-- **Time taken:** TODO minutes
-
-
-### Fault 1: Locked-out user
-- **Problem:** A Sales user reported they could not sign in to CLIENT and saw "The referenced account is currently locked out."
-- **Cause:** The account lockout policy (locks after 5 failed attempts) had locked the account after repeated wrong passwords.
-- **Fix:** In Active Directory Users and Computers on DC, opened the user's Properties > Account tab and ticked "Unlock account". (PowerShell alternative: `Unlock-ADAccount -Identity <username>`.)
-- **Verified:** The user signed in successfully on CLIENT, and the Account tab no longer showed the account as locked.
+- **Problem:**  A HR user reported that they could not sign in to the CLIENT and saw the reference "```The referenced account is currently logged out and can not be logged on to```"
+- **Cause:** The account lockout policy (locks after 5 wrong attempts) had locked the account after repeated wrong password.
+- **Fix:** Located the user's account from the Sales OU in Domain - corp.local. Right clicked the user; clicked on "Properties", switched to "Account" tab, then ticked "Unlock Account"
+- **Verified:** The user signed in successfully on the CLIENT PC; the account no longer showed "Account locked"
 - **Time taken:** 10 minutes
 
+*Sign-in screen displaying "Referenced account locked...".*
+![A locked-out user account ](screenshots/day2_08_LoggedOutUser.png)
+
+*Account tab for the user in Active Directory Users and Computers showing "Unlock account" available.*
+![Locked account in Active Directory](screenshots/day2_09_LoggedOutUser2.png)
 
 
-![TODO: what this screenshot proves](screenshots/day2-02-fault1-TODO.png)
+### Fault 2: Forgotten password
+- **Problem:** An IT user reported they could not remember their password and could not sign in to CLIENT.
+- **Cause:** The user had forgotten their password. The account itself was enabled and not locked out.
+- **Fix:** After confirming the user's identity, opened Active Directory Users and Computers on DC, right-clicked the user, chose Reset Password, set a temporary password and ticked "User must change password at next logon".
+- **Verified:** The user signed in to CLIENT with the temporary password, was prompted to choose a new one, and reached the desktop.
+- **Time taken:** 10 minutes
 
-### Fault 2: TODO short title
-- **Problem:** TODO what the user reported
-- **Cause:** TODO what was actually wrong
-- **Fix:** TODO what you did
-- **Verified:** TODO how you proved it was fixed
-- **Time taken:** TODO minutes
+*Reset Password dialog in Active Directory Users and Computers with "User must change password at next logon" ticked.*
+![Reset Password in Active Directory](screenshots/day2_10_reset_password.png)
 
-![TODO: what this screenshot proves](screenshots/day2-02-fault2-TODO.png)
 
-### Fault 3: TODO short title
-- **Problem:** TODO what the user reported
-- **Cause:** TODO what was actually wrong
-- **Fix:** TODO what you did
-- **Verified:** TODO how you proved it was fixed
-- **Time taken:** TODO minutes
+*CLIENT sign-in screen prompting the user to set a new password after the reset.*
+![Password change prompt on sign-in](screenshots/day2_11_password_changet.png)
 
-![TODO: what this screenshot proves](screenshots/day2-02-fault3-TODO.png)
 
-### Fault 4: TODO short title
-- **Problem:** TODO what the user reported
-- **Cause:** TODO what was actually wrong
-- **Fix:** TODO what you did
-- **Verified:** TODO how you proved it was fixed
-- **Time taken:** TODO minutes
+### Fault 3: User in the wrong OU
+- **Problem:** An IT user reported that they couldn't access the Control Panel and related settings after signing in.
+- **Cause:** The user account was sitting in the HR OU, where "Block Control Panel" policy has been applied.
+- **Fix:** Moved the user to the IT OU in Active Directory Users and Computers; right-click the user, choose "Move", select the IT OU; then ran `gpupdate /force` on CLIENT and signed out and back in.
+- **Verified:** The user was able to access the "Control Panel" settings. `gpresult /r`shows that "Block Control Panel" policy is no longer listed under the user's GPO applied policies.  
+- **Time taken:** 15 minutes
 
-![TODO: what this screenshot proves](screenshots/day2-02-fault4-TODO.png)
+*Active Directory Users and Computers showing the IT user inside the HR OU.*
 
-### Fault 5: TODO short title
-- **Problem:** TODO what the user reported
-- **Cause:** TODO what was actually wrong
-- **Fix:** TODO what you did
-- **Verified:** TODO how you proved it was fixed
-- **Time taken:** TODO minutes
+![User in the wrong OU](screenshots/day2_12_WrongOU_Before.png)
 
-![TODO: what this screenshot proves](screenshots/day2-02-fault5-TODO.png)
+
+*Command prompt `gpresult /r` on CLIENT showing the "Block Control Panel" policy is no longer listed.*
+
+![User OU after the move](day2_13_WrongOU_After.png)
+
+
 
 ## Assignment 3: Rebuild a PC
 
@@ -188,7 +182,7 @@ TODO paste commands here (remove passwords and keys)
 	*Rebuilt CLIENT pc by reinstalling Windows 10 and rejoining it to the domain.*
 	
 - **Skills practised:** 
-	`Group Policy management` 
-	`DNS troubleshooting` 
-	`Active Directory administration`
-	`Technical documentation`
+	-	`Group Policy management` 
+	-	`DNS troubleshooting` 
+	-	`Active Directory administration`
+	-	`Technical documentation`
