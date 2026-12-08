@@ -105,7 +105,7 @@ gpresult /r
 
 
 *CLIENT sign-in screen prompting the user to set a new password after the reset.*
-![Password change prompt on sign-in](screenshots/day2_11_password_changet.png)
+![Password change prompt on sign-in](screenshots/day2_11_password_change.png)
 
 
 ### Fault 3: User in the wrong OU
