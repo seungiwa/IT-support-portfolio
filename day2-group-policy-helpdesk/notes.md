@@ -122,7 +122,7 @@ gpresult /r
 
 *Command prompt `gpresult /r` on CLIENT showing the "Block Control Panel" policy is no longer listed.*
 
-![User OU after the move](day2_13_WrongOU_After.png)
+![User OU after the move](screenshots/day2_13_WrongOU_After.png)
 
 
 
