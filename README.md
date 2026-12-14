@@ -24,8 +24,8 @@
 | Day | Focus | Outcome |
 | --- | --- | --- |
 | 1 | [Lab build, domain, OUs and users](day1-lab-build-domain-users/notes.md) | Created VMs; installed Active Directory Domain Services; created OUs |
-| 2 | [Group Policy, helpdesk drills, PC rebuild](day2-group-policy-helpdesk/notes.md) | TODO one line on the outcome |
-| 3 | [Microsoft 365 tenant, users, MFA, email drills](day3-microsoft-365-admin/notes.md) | TODO one line on the outcome |
+| 2 | [Group Policy, helpdesk drills, PC rebuild](day2-group-policy-helpdesk/notes.md) | Applied group policy to OUs in Active directory domains; Diagnosed and fixed helpdesk issues; Rebuilt Client PC and joined to a domain |
+| 3 | [Microsoft 365 tenant, users, MFA, email drills](day3-microsoft-365-admin/notes.md) | To be completed |
 | 4 | [Onboarding, Teams, ServiceNow ticket queue](day4-onboarding-teams-servicenow/notes.md) |To be completed |
 | 5 | [Knowledge article, remote support, PDQ Deploy](day5-knowledge-remote-pdq/notes.md) |To be completed|
 | 6 | [Customer role-play, TCP/IP, DHCP and DNS, Wireshark](day6-customers-tcpip-dhcp-dns/notes.md) | To be completed |
@@ -36,8 +36,8 @@
 | Measure | Result | Evidence |
 | --- | --- | --- |
 | Users created in Active Directory | 10 | [Day 1](day1-lab-build-domain-users/notes.md) |
-| Group Policies configured and tested | TODO | [Day 2](day2-group-policy-helpdesk/notes.md) |
-| Active Directory helpdesk faults fixed | TODO | [Day 2](day2-group-policy-helpdesk/notes.md) |
+| Group Policies configured and tested | 4 | [Day 2](day2-group-policy-helpdesk/notes.md) |
+| Active Directory helpdesk faults fixed | 3 | [Day 2](day2-group-policy-helpdesk/notes.md) |
 | Microsoft 365 users licensed and secured with MFA | To be completed|
 | Email and calendar faults fixed | To be completed|
 | ServiceNow incidents resolved | To be completed|
