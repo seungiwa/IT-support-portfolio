@@ -1,4 +1,4 @@
-# Windows 11 deployment checklist
+# Windows 10 deployment checklist
 
 **Machine name:** CLIENT  |  **Date:** 04-12-2026  |  **Done by:** Seun Giwa
 
@@ -9,7 +9,7 @@
 - [ ] Domain admin or join credentials available
 
 ## Install
-- [ ] Boot from media and install Windows 11
+- [ ] Boot from media and install Windows 10
 - [ ] Set the computer name to CLIENT
 - [ ] Set the client's DNS server to the domain controller (192.168.1.10)
 - [ ] Confirmed `nslookup corp.local` returned the DC's address.
