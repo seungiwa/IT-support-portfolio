@@ -45,7 +45,7 @@
 | ServiceNow incidents resolved | In progress |  |
 | Remote tools used | In progress|  |
 | Packages deployed with PDQ Deploy | In progress |  |
-| Subnets designed | 4 subnets | [Day 6](day6-customers-tcpip-dhcp-dns/subnet-table.md) |
+| Subnets designed | 4 subnets designed and documented, with network addresses, subnet masks, usable IP ranges, and broadcast addresses. | [Day 6](day6-customers-tcpip-dhcp-dns/subnet-table.md) |
 | Windows hardening settings applied | In progress |  |
 
 ## Skills demonstrated
