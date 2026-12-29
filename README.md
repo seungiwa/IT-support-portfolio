@@ -19,6 +19,7 @@
 | Networking | Cisco Packet Tracer, Wireshark, TCP/IP, DHCP, DNS |
 | Security | In progress |
 
+
 ## What I built
 
 | Day | Focus | Outcome |
@@ -56,6 +57,7 @@
 - DHCP, DNS
 - Windows hardening
 - Technical documentation
+
 
 ## 📬 Contact
 

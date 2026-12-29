@@ -105,7 +105,7 @@ gpresult /r
 
 
 *CLIENT sign-in screen prompting the user to set a new password after the reset.*
-![Password change prompt on sign-in](screenshots/day2_11_password_changet.png)
+![Password change prompt on sign-in](screenshots/day2_11_password_change.png)
 
 
 ### Fault 3: User in the wrong OU
@@ -122,7 +122,7 @@ gpresult /r
 
 *Command prompt `gpresult /r` on CLIENT showing the "Block Control Panel" policy is no longer listed.*
 
-![User OU after the move](day2_13_WrongOU_After.png)
+![User OU after the move](screenshots/day2_13_WrongOU_After.png)
 
 
 
