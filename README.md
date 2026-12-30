@@ -47,13 +47,13 @@ I am seeking an IT support or helpdesk role where I can apply structured trouble
 |---|---|---|
 | Active Directory users created | 10 users across 3 OUs: HR, IT and Sales | [Day 1 notes](day1-lab-build-domain-users/notes.md) |
 | Group Policies configured and tested | 4 GPOs: password length, account lockout, drive mapping and Control Panel restriction | [Day 2 notes](day2-group-policy-helpdesk/notes.md) |
-| Active Directory helpdesk faults resolved | 2 faults: account lockout and forgotten password | [Day 2 notes](day2-group-policy-helpdesk/notes.md) |
+| Active Directory helpdesk faults resolved | 3 helpdesk faults: account lockout, forgotten password, user assigned to the wrong OU | [Day 2 notes](day2-group-policy-helpdesk/notes.md) |
 | Microsoft 365 users licensed and secured with MFA | In progress | — |
 | Email and calendar faults resolved | In progress | — |
 | ServiceNow incidents resolved | In progress | — |
 | Remote support tools used | In progress | — |
 | Packages deployed with PDQ Deploy | In progress | — |
-| Subnets designed and documented | 4 subnets | [Day 6 subnet table](day6-customers-tcpip-dhcp-dns/subnet-table.md) |
+| Subnets designed and documented | Divided 192.168.1.0/24 into 4 subnets | [Day 6 subnet table](day6-customers-tcpip-dhcp-dns/subnet-table.md) |
 | Windows hardening settings applied | In progress | — |
 
 ## Skills demonstrated and developing
